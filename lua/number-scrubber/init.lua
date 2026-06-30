@@ -7,7 +7,6 @@ local last_changenr = nil
 local drag_started = false
 
 M.setup = function()
-  print('number-scrubber setup')
   vim.opt.mouse = 'a'
   lsp_client.start(lsp_config)
   vim.keymap.set({ 'i', 'n' }, '<RightMouse>', M.drag_start, { silent = true })
