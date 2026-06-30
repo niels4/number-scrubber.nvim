@@ -8,12 +8,13 @@ M.start = function(configIn)
     return
   end
   local config = vim.tbl_extend('force', configIn, { on_exit = M.on_exit })
-  local id = vim.lsp.start_client(config)
+  local id = vim.lsp.start(config)
   if not id then
     return
   end
   clientId = id
   client = vim.lsp.get_client_by_id(clientId)
+  vim.lsp.enable(config.name)
 end
 
 M.notify = function(method, params)
