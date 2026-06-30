@@ -12,7 +12,7 @@ npm install -g number-scrubber
 
 websocket-text-relay.nvim can be installed using [lazy.nvim](https://github.com/rockerBOO/lazy.nvim).
 
-Add the following line to your Neovim configuration to install websocket-text-relay.nvim:
+Add the following line to your Lazy setup to install websocket-text-relay.nvim:
 
 ```lua
 require('lazy').setup {
@@ -38,16 +38,8 @@ This plugin is experimental and still in alpha status, there are some known issu
 I created this tool because I needed it for my own projects. I'm publishing it on github so its easier
 to install and to share with others that may find it useful.
 
-
 ## Known issues
 
-- When using multiple monitors on a mac, make sure the left most monitor is your primary monitor. Otherwise
-any mouse coordinates in that monitor will be negative, and the underlying node module (robotjs) has trouble handling
-mouse positions with negative coordinates
+- Sometimes its possible to release the right mouse button while the cursor is outside of the editor window. This will get you stuck in a dragging state. To fix this, simply press and release the right mouse button again while the cursor is over the editor window.
 
-- Sometimes its possible to release the right mouse button while the cursor is outside of the editor window. This
-will get you stuck in a dragging state. To fix this, simply press and release the right mouse button again while the cursor
-is over the editor window.
-
-- number-scrubber only been tested using MacOS. In theory robotjs should also work on linux and windows machines, but I haven't
-been able to test that myself yet.
+- number-scrubber only been tested using MacOS. In theory robotjs should also work on linux and windows machines, but I haven't been able to test that myself yet.
