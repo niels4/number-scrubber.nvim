@@ -15,6 +15,7 @@ end
 
 M.drag_start = function()
   if drag_started then
+    M.drag_end()
     return
   end
   drag_started = true
